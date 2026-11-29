@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MiLB Attendance Trends</title>
+<meta name="description" content="Game-by-game attendance for every Minor League Baseball team, 2022 to now.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">MiLB Attendance</a>
+  <button id="menuBtn" class="icon-btn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+</header>
+<div id="scrim" hidden></div>
+<nav id="drawer" aria-label="Menu" hidden>
+  <div class="drawer-head"><strong>Menu</strong><button id="closeBtn" class="icon-btn" aria-label="Close menu">✕</button></div>
+  <div id="drawerLinks"></div>
+  <div class="drawer-sec">
+    <div class="lbl">Dark mode</div><div id="setTheme"></div>
+    <div class="lbl">Number shown</div><div id="setMetric"></div>
+    <p class="hint">Up and down are always shown with an arrow (▲ ▼) as well as color.</p>
+  </div>
+</nav>
+<div id="banner" hidden></div>
+<main id="app"></main>
+<footer class="foot">Data: MLB Stats API (regular-season games). Independent project, not affiliated with MLB or MiLB.</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
